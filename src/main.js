@@ -290,3 +290,17 @@ addEventListener('pointerdown', () => {
     gsap.to(fly, { x: gsap.utils.random(-120, 120), y: gsap.utils.random(-120, 120), duration: 0.5, yoyo: true, repeat: 1, overwrite: true })
   })
 })
+
+const startButton = $('#board')
+startButton.disabled = true
+startButton.textContent = 'Loading…'
+
+const needed = [...sprites, ...['dust', 'sparkle', 'notes', 'love', 'burst'].flatMap(n => seq(`fx-${n}`, 5))]
+Promise.all(needed.map(name => {
+  const image = new Image()
+  image.src = url(name)
+  return image.decode().catch(() => console.warn('Image failed:', name))
+})).then(() => {
+  startButton.disabled = false
+  startButton.textContent = 'Hold to Start 🎫'
+})
