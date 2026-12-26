@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" crossorigin="anonymous" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fredoka:wght@400;600&display=swap">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>A date for Hana</title>
+</head>
+<body>
+  <div id="flies"></div>
+  <div id="intro">
+    <div class="door left"></div>
+    <div class="door right"></div>
+    <button id="board">Hold to Start 🎫</button>
+  </div>
+  <button id="mute" hidden>🔊</button>
+  <div id="stars"></div>
+  <div id="sun"></div>
+  <div id="moon"></div>
+  <div id="ticket"><b></b><span></span><div id="hearts"></div></div>
+  <svg id="map" viewBox="80 220 240 240">
+    <path id="track" d="M200 340C80 260 20 190 20 115C20 55 65 20 115 20C155 20 185 45 200 80C215 45 245 20 285 20C335 20 380 55 380 115C380 190 320 260 200 340Z"/>
+    <g id="stations"></g>
+    <g id="train">
+      <g id="walker"></g>
+      <text id="prop" x="62" y="-20" text-anchor="middle">👋</text>
+    </g>
+  </svg>
+  
+  <button id="polaroid">
+    <span class="face"><span id="photo"></span><small></small></span>
+    <span class="face back"></span>
+  </button>
+  
+  <div id="lottie"></div>
+
+  <div id="card"><small></small><h2></h2><p></p></div>
+  <div id="scroll"></div>
+  
+  <div id="end"></div>
+  <div id="final">
+    <div id="keepsake"></div>
+    <button id="save">Save ticket 💌</button>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
